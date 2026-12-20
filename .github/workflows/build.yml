@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: sudo apt-get update
+      - run: sudo apt-get install -y clang cmake git ninja-build pkg-config libgtk-3-dev liblzma-dev libstdc++-12-dev mesa-utils libglu1-mesa
       - run: pip install flet telethon
       - run: flet build apk --verbose
       - uses: actions/upload-artifact@v4
