@@ -33,5 +33,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: telegram-zool-apk
-          path: build/apk/*/.apk
+          path: build/*/*.apk
           if-no-files-found: error
