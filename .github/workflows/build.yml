@@ -1,5 +1,9 @@
 name: Build Telegram Zool APK
-on: push
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,4 +27,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Telegram-Zool-APK
-          path: build/*/.apk
+          path: build/apk/telegram-zool.apk
